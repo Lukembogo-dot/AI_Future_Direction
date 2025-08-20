@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+venv/
+.git
+.gitignore
+dist/
+build/
+.pytest_cache/
+Edge_AI.ipynb
+AI Future Direction.pdf
